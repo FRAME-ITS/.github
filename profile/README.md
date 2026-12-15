@@ -38,7 +38,7 @@ Changes are decided by the FRAME Maintainers according to their impact – from 
 
 ## Licence
 
-Each repository states its licence in its LICENSE file. A common licensing scheme for the FRAME content and code is being prepared by the FRAME Maintainers.
+FRAME content – the FRAME model and its exports, reference architectures, guides and website texts – is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); scripts, workflows and configuration under the MIT licence. © AustriaTech on behalf of the FRAME Forum and contributors. This applies to releases 5.0 and later. How to credit FRAME: <https://frame-its.github.io/FRAME-online/credit/>.
 
 ## Acknowledgment
 
