@@ -11,7 +11,7 @@ This repository holds what applies to the whole FRAME-ITS organisation on GitHub
 | `ISSUE_TEMPLATE/` | Issue templates of this repository (and default templates for repositories without their own) |
 | `LICENSE`, `LICENSE-CODE` | Licences of this repository: texts CC BY 4.0, code MIT – the common FRAME licensing scheme (decision FRAME-D3) |
 
-The files apply to every FRAME-ITS repository that does not have its own version; FRAME and FRAME-online have their own contributing guidelines and issue templates.
+The files apply to every FRAME-ITS repository that does not have its own version (for example frame-next, the one-page website of the FRAME-NEXT project); FRAME and FRAME-online have their own contributing guidelines and issue templates.
 
 ## Issues in this repository
 

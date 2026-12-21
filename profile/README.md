@@ -14,6 +14,7 @@ This organisation hosts the maintained FRAME repositories. FRAME is maintained b
 |---|---|
 | [**FRAME**](https://github.com/FRAME-ITS/FRAME) | The FRAME Architecture Tool: Enterprise Architect model with the FRAME Repository, the Metamodel and the reference architectures; model history, YAML exports, FRAME toolbox (MDG technology) |
 | [**FRAME-online**](https://github.com/FRAME-ITS/FRAME-online) | Source of the FRAME website |
+| [**frame-next**](https://github.com/FRAME-ITS/frame-next) | One-page website of the completed FRAME-NEXT project (2018–2021), which produced FRAME version 5 ([preview](https://frame-its.github.io/frame-next/); to be served at frame-next.eu) |
 | [**.github**](https://github.com/FRAME-ITS/.github) | Organisation profile, shared community files, organisation-wide issues |
 
 ## Get FRAME
